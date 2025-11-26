@@ -1,0 +1,261 @@
+{
+    "test_cases": [
+        {
+            "id": "rag_internal_01",
+            "question": "What is eiffeil tower?",
+            "expected_sources": [
+                "eiff.txt"
+            ],
+            "expected_keywords": [
+                "eiffeil",
+                "tower"
+            ]
+        },
+        {
+            "id": "rag_internal_02",
+            "question": "what is Lambda function code ?",
+            "expected_sources": [
+                "12_building-lambda-functions-with-typescript.md"
+            ],
+            "expected_keywords": [
+                "lambda",
+                "functions",
+                "code"
+            ]
+        },
+        {
+            "id": "rag_internal_03",
+            "question": "what is Lambda execution ?",
+            "expected_sources": [
+                "03_what-is-aws-lambda.md"
+            ],
+            "expected_keywords": [
+                "lambda",
+                "execution"
+            ]
+        },
+        {
+            "id": "rag_internal_04",
+            "question": "how to create lambda function ?",
+            "expected_sources": [
+                "04_create-your-first-lambda-function.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "execution"
+            ]
+        },
+        {
+            "id": "rag_internal_05",
+            "question": "how to create an IAM ?",
+            "expected_sources": [
+                "05_getting-started-with-example-applications-and-patterns.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "IAM"
+            ]
+        },
+        {
+            "id": "rag_internal_06",
+            "question": "how to create an IAM ?",
+            "expected_sources": [
+                "05_getting-started-with-example-applications-and-patterns.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "IAM"
+            ]
+        },
+        {
+            "id": "rag_internal_07",
+            "question": "how to build an IAM ?",
+            "expected_sources": [
+                "05_getting-started-with-example-applications-and-patterns.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "IAM"
+            ]
+        },
+        {
+            "id": "rag_internal_08",
+            "question": "how to build lambda functions with java ?",
+            "expected_sources": [
+                "15_building-lambda-functions-with-java.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "java"
+            ]
+        },
+        {
+            "id": "rag_internal_09",
+            "question": "how to create lambda functions with java ?",
+            "expected_sources": [
+                "15_building-lambda-functions-with-java.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "java"
+            ]
+        },
+        {
+            "id": "rag_internal_10",
+            "question": "how to create lambda functions with a programming language ?",
+            "expected_sources": [
+                "15_building-lambda-functions-with-java.md",
+                "16_building-lambda-functions-with-go.md",
+                "17_building-lambda-functions-with-c.md"
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "java"
+            ]
+        },
+        {
+            "id": "rag_internal_11",
+            "question": "how to build function in sql ?",
+            "expected_sources": [
+                ""
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "java"
+            ]
+        },
+        {
+            "id": "rag_internal_12",
+            "question": "how to build lambda function in sql ?",
+            "expected_sources": [
+                ""
+            ],
+            "expected_keywords": [
+                "create",
+                "lambda",
+                "java"
+            ]
+        },
+        {
+            "id": "rag_internal_13",
+            "question": "what is security in lambda aws ?",
+            "expected_sources": [
+                "25_security-in-aws-lambda.md"
+            ],
+            "expected_keywords": [
+                "security",
+                "aws",
+                "lambda"
+            ]
+        },
+        {
+            "id": "rag_internal_14",
+            "question": "how to configure aws lambda function ?",
+            "expected_sources": [
+                "08_configuring-aws-lambda-functions.md"
+            ],
+            "expected_keywords": [
+                "configure",
+                "aws",
+                "lambda"
+            ]
+        },
+        {
+            "id": "rag_internal_14",
+            "question": "what is lambra runtimes ?",
+            "expected_sources": [
+                "07_lambda-runtimes.md"
+            ],
+            "expected_keywords": [
+                "configure",
+                "aws",
+                "lambda"
+            ]
+        },
+        {
+            "id": "rag_internal_15",
+            "question": "how to test serverless functions ?",
+            "expected_sources": [
+                "21_how-to-test-serverless-functions-and-applications.md"
+            ],
+            "expected_keywords": [
+                "functions",
+                "serverless",
+                "applications"
+            ]
+        },
+        {
+            "id": "rag_internal_16",
+            "question": "how to test serverless applications ?",
+            "expected_sources": [
+                "21_how-to-test-serverless-functions-and-applications.md"
+            ],
+            "expected_keywords": [
+                "functions",
+                "serverless",
+                "applications"
+            ]
+        },
+        {
+            "id": "rag_internal_17",
+            "question": "what best practice  to work with aws ?",
+            "expected_sources": [
+                "20_best-practices-for-working-with-aws-lambda-functions.md"
+            ],
+            "expected_keywords": [
+                "functions",
+                "serverless",
+                "applications"
+            ]
+        },
+        {
+            "id": "rag_internal_18",
+            "question": "what best practice  to work with aws ?",
+            "expected_sources": [
+                "20_best-practices-for-working-with-aws-lambda-functions.md"
+            ],
+            "expected_keywords": [
+                "functions",
+                "serverless",
+                "applications"
+            ]
+        },
+        {
+            "id": "rag_internal_18",
+            "question": "what best practice  to work with aws ?",
+            "expected_sources": [
+                "20_best-practices-for-working-with-aws-lambda-functions.md"
+            ],
+            "expected_keywords": [
+                "functions",
+                "serverless",
+                "applications"
+            ]
+        },
+        {
+            "id": "rag_internal_19",
+            "question": "what is GraphRAG ?",
+            "expected_sources": [
+                "livrable_week_1 fr _correction.pdf"
+            ],
+            "expected_keywords": [
+                "GraphRAG"
+            ]
+        },
+        {
+            "id": "rag_internal_20",
+            "question": "what is Chunking ?",
+            "expected_sources": [
+                "livrable_week_1 fr _correction.pdf"
+            ],
+            "expected_keywords": [
+                "Chunking"
+            ]
+        }
+    ]
+}

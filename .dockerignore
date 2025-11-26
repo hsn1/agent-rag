@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+
+
+*.log
+
+# --- Git ---
+.git/
+.gitignore
+
+# --- Docker ---
+Dockerfile
+docker-compose*.yml
+*.dockerignore
+
+# --- OS / Editor junk ---
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Build artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- Data ---
+*.sqlite
+*.sqlite3
+data/
+tmp/

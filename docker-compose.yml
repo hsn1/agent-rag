@@ -1,0 +1,21 @@
+version: '3'
+services:
+  rag_app:
+    build: .
+    environment:
+      - DATADIR=/app/data
+      - LANCEDB_PATH=/tmp/lancedb
+      - EMBEDDING_MODEL=BAAI/bge-base-en-v1.5
+      - CROSS_ENCODER_MODEL=BAAI/bge-reranker-base
+      - LLM_MODEL=google/flan-t5-base
+      - CHUNK_SIZE=500
+      - MAX_QUERY_LENGTH=1000
+      - ALLOWED_EXTENSIONS={".txt", ".md", ".pdf"}
+      - WORKER=8
+    volumes:
+      - ./lancedb:/tmp/lancedb
+      - .:/app
+    ports:
+      - "8006:8006"
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8006 --reload --log-level debug
+  
